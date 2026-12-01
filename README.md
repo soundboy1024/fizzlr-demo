@@ -25,3 +25,5 @@ GitHub Pages will serve `index.html` automatically.
 - `assets/lioren-tech-render.jpg`
 - `assets/lioren-brand-horizontal.png`
 - `assets/lioren-demo.mp4`
+
+RIP Lioren
